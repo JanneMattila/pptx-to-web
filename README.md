@@ -6,6 +6,7 @@ Two cooperating apps:
 
 - **[`converter/`](./converter/)** — Python + uv app. Renders each `.pptx` slide (and each click-step of its animations) to a Full-HD PNG, plus an `index.json` manifest. Uses Microsoft PowerPoint COM automation on Windows for highest-fidelity rendering.
 - **[`viewer/`](./docs/)** — Single-page HTML/CSS/JS PWA. Loads `index.json` from a URL, pre-caches all slide images via a Service Worker (true offline), and presents them with PowerPoint-like keyboard shortcuts.
+  - [Hosted viewer](https://jannemattila.github.io/pptx-to-web/)
 
 ## Quick start
 
