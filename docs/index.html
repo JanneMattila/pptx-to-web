@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <title>Slides</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="stage" aria-label="Slide viewer">
+    <img id="slide" alt="" decoding="sync" />
+  </main>
+
+  <div id="status" class="status" role="status" aria-live="polite">
+    <span id="status-text">Loading…</span>
+  </div>
+
+  <div id="hud" class="hud" aria-hidden="true">
+    <span id="hud-current">1</span>
+    <span class="hud-sep">/</span>
+    <span id="hud-total">?</span>
+  </div>
+
+  <div id="jump" class="jump" aria-hidden="true">
+    <span>Go to slide:&nbsp;</span><span id="jump-buf"></span><span class="jump-caret">_</span>
+  </div>
+
+  <div id="offline" class="offline" hidden>Offline</div>
+
+  <noscript>
+    <p style="color:#fff;padding:1em">JavaScript is required to view this presentation.</p>
+  </noscript>
+
+  <dialog id="src-dialog" aria-labelledby="src-dialog-title">
+    <form id="src-form">
+      <h2 id="src-dialog-title">Open Presentation</h2>
+      <label for="src-input">Presentation URL</label>
+      <input id="src-input" type="text" placeholder="https://example.com/my-deck" autocomplete="url" />
+      <button type="submit">Open</button>
+    </form>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
